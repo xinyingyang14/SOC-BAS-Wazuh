@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+**/wazuh_indexer_ssl_certs/
+**/docker-compose*.yml
+**/local.yml
+**/internal_users.yml
+**/.soc-replay-*

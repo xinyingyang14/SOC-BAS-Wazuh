@@ -1,0 +1,12 @@
+Metric,Before,After
+True Positive,1,2
+False Positive,0,0
+True Negative,1,1
+False Negative,1,0
+Insufficient Evidence,1,1
+Accuracy,66.67%,100%
+Precision,100%,100%
+Recall,50%,100%
+F1 Score,66.67%,100%
+False Positive Rate,0%,0%
+False Negative Rate,50%,0%

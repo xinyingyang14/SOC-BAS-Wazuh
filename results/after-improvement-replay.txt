@@ -1,0 +1,104 @@
+
+Starting wazuh-logtest v4.14.10
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 26 20:00:01 ws01 snoopy[101]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/uname]: uname -a'
+	timestamp: 'Dec 26 20:00:01'
+	hostname: 'ws01'
+	program_name: 'snoopy'
+
+**Phase 2: Completed decoding.
+	name: 'snoopy-ain'
+	command: 'uname -a'
+	cwd: '/home/alice'
+	dstuser: 'alice'
+	filename: '/usr/bin/uname'
+	srcuser: 'alice'
+	tty: '(none)'
+	uid: '1000'
+
+**Phase 3: Completed filtering (rules).
+	id: '100102'
+	level: '3'
+	description: '系統資訊探索：alice 執行 uname -a'
+	groups: '['ain', 'snoopy', 'ain_discovery']'
+	firedtimes: '1'
+	mail: 'False'
+	mitre.id: '['T1082']'
+	mitre.tactic: '['Discovery']'
+	mitre.technique: '['System Information Discovery']'
+
+**Alert to be generated.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 26 20:00:02 ws01 snoopy[102]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/hostname]: hostname'
+	timestamp: 'Dec 26 20:00:02'
+	hostname: 'ws01'
+	program_name: 'snoopy'
+
+**Phase 2: Completed decoding.
+	name: 'snoopy-ain'
+	command: 'hostname'
+	cwd: '/home/alice'
+	dstuser: 'alice'
+	filename: '/usr/bin/hostname'
+	srcuser: 'alice'
+	tty: '(none)'
+	uid: '1000'
+
+**Phase 3: Completed filtering (rules).
+	id: '100102'
+	level: '3'
+	description: '系統資訊探索：alice 執行 hostname'
+	groups: '['ain', 'snoopy', 'ain_discovery']'
+	firedtimes: '2'
+	mail: 'False'
+	mitre.id: '['T1082']'
+	mitre.tactic: '['Discovery']'
+
+	mitre.technique: '['System Information Discovery']'
+**Alert to be generated.
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 26 20:00:03 ws01 snoopy[103]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/date]: date'
+	timestamp: 'Dec 26 20:00:03'
+	hostname: 'ws01'
+	program_name: 'snoopy'
+
+**Phase 2: Completed decoding.
+	name: 'snoopy-ain'
+	command: 'date'
+	cwd: '/home/alice'
+	dstuser: 'alice'
+	filename: '/usr/bin/date'
+	srcuser: 'alice'
+	tty: '(none)'
+	uid: '1000'
+
+**Phase 3: Completed filtering (rules).
+	id: '100100'
+	level: '0'
+	description: '指令執行紀錄：alice 執行 date'
+	groups: '['ain', 'snoopy']'
+	firedtimes: '1'
+	mail: 'False'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 26 20:00:04 ws01 snoopy[104]: [login:alice uid:1000 username:alice]'
+	timestamp: 'Dec 26 20:00:04'
+	hostname: 'ws01'
+	program_name: 'snoopy'
+
+**Phase 2: Completed decoding.
+	name: 'snoopy-ain'
+
+**Phase 3: Completed filtering (rules).
+	id: '100100'
+	level: '0'
+	description: '指令執行紀錄： 執行 '
+	groups: '['ain', 'snoopy']'
+	firedtimes: '2'
+
+	mail: 'False'

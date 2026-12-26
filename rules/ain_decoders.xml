@@ -1,0 +1,18 @@
+<!-- snoopy 指令紀錄解碼器：
+  ws01 snoopy[123]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/whoami]: whoami -->
+<decoder name="snoopy-ain">
+  <program_name>^snoopy</program_name>
+</decoder>
+
+<decoder name="snoopy-ain-fields">
+  <parent>snoopy-ain</parent>
+  <regex type="pcre2">^\[login:(\S+) uid:(\d+) username:(\S+) tty:(\S+) cwd:(\S+) filename:(\S+)\]: (.+)$</regex>
+  <order>srcuser,uid,dstuser,tty,cwd,filename,command</order>
+</decoder>
+
+<!-- Lab 4 隔離紀錄 -->
+<decoder name="ain-isolation">
+  <program_name>^ain-isolation</program_name>
+  <regex type="pcre2">host (\S+) (isolated|released)</regex>
+  <order>dstuser,status</order>
+</decoder>

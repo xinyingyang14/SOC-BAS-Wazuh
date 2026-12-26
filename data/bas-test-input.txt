@@ -1,0 +1,4 @@
+Dec 26 20:00:01 ws01 snoopy[101]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/uname]: uname -a
+Dec 26 20:00:02 ws01 snoopy[102]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/hostname]: hostname
+Dec 26 20:00:03 ws01 snoopy[103]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/date]: date
+Dec 26 20:00:04 ws01 snoopy[104]: [login:alice uid:1000 username:alice]

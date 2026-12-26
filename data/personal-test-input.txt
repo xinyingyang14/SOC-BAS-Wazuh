@@ -1,0 +1,2 @@
+Dec 26 20:10:00 ws01 snoopy[201]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/hostname]: hostname
+Dec 26 20:10:00 ws01 snoopy[201]: [login:alice uid:1000 username:alice tty:(none) cwd:/home/alice filename:/usr/bin/hostname]: hostname --help
